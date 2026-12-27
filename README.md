@@ -1,5 +1,8 @@
 # بيانات زراعية مصر الأساسية — Egypt core agricultural data
 
+**أسئلة يجيبها:** هل زادت المساحة المزروعة؟ وأين تراجع إنتاج الغذاء الأساسي؟
+**Questions it answers:** Did cropped area grow, and where did staple output fall?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -66,3 +69,17 @@ python3 build_snapshot.py    # data/raw -> data/snapshot.json
 python3 build/build.py       # -> app/Egypt-Agri.html
 python3 verify.py            # independent check (needs Chrome)
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build.py` to run after fetching the data from the source.
